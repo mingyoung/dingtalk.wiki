@@ -1,10 +1,16 @@
-# 目录
+## 使用前
 
-* 基本使用
-    * [安装](#installation)
-    * [配置](#configuration)
-* API
-    * [人员管理](#)
-    * [部门管理](#)
-* 其他
-    * [自定义缓存](#)
+**⚠️ 配合[钉钉官方文档](https://open-doc.dingtalk.com/)一起食用效果更佳 :)**
+
+## 实例化
+
+```php
+use EasyDingTalk\Application;
+
+$options = [
+    'corp_id' => 'ding1234567890',
+    'corp_secret' => 'chpHdUyCOm3NwkxnnOenCnppsSmEr',
+];
+
+$app = new Application($options);
+```
