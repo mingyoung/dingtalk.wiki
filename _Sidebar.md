@@ -11,3 +11,6 @@
 * 智能办公
   * [考勤管理](https://github.com/mingyoung/dingtalk/wiki/考勤管理)
   * [签到管理](https://github.com/mingyoung/dingtalk/wiki/签到管理)
+
+* 文件管理
+  * [多媒体管理](https://github.com/mingyoung/dingtalk/wiki/多媒体管理)
